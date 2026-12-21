@@ -1,0 +1,23 @@
+command_id: 7B0.7B8.2121
+test_cases:
+- expected_values:
+    PRADO_VSS: 0
+  response: 7B803612100
+- expected_values:
+    PRADO_VSS: 7.68
+  response: 7B803612106
+- expected_values:
+    PRADO_VSS: 12.8
+  response: 7B80361210A
+- expected_values:
+    PRADO_VSS: 17.92
+  response: 7B80361210E
+- expected_values:
+    PRADO_VSS: 38.4
+  response: 7B80361211E
+- expected_values:
+    PRADO_VSS: 44.8
+  response: 7B803612123
+- expected_values:
+    PRADO_VSS: 48.64
+  response: 7B803612126

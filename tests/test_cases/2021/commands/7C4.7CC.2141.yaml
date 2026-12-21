@@ -1,0 +1,18 @@
+command_id: 7C4.7CC.2141
+test_cases:
+- expected_values:
+    PRADO_AIR_MIX_SERVO_ACT_D: 80
+    PRADO_AIR_MIX_SERVO_TARG_D: 80
+  response: 7CC066141505001D4
+- expected_values:
+    PRADO_AIR_MIX_SERVO_ACT_D: 91
+    PRADO_AIR_MIX_SERVO_TARG_D: 91
+  response: 7CC0661415B5B01D4
+- expected_values:
+    PRADO_AIR_MIX_SERVO_ACT_D: 97
+    PRADO_AIR_MIX_SERVO_TARG_D: 97
+  response: 7CC066141616101D2
+- expected_values:
+    PRADO_AIR_MIX_SERVO_ACT_D: 127
+    PRADO_AIR_MIX_SERVO_TARG_D: 127
+  response: 7CC0661417F7F01D2

@@ -1,0 +1,5 @@
+command_id: 700.708.22106C
+test_cases:
+- expected_values:
+    PRADO_12V_DISCONNECT_ODO: 65535
+  response: 7080562106CFFFF

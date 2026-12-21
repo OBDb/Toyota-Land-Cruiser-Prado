@@ -1,0 +1,26 @@
+command_id: 700.708.22112C
+test_cases:
+- expected_values:
+    PRADO_INJ_VOLUME_TGT: 0
+  response: 7080562112C0000
+- expected_values:
+    PRADO_INJ_VOLUME_TGT: 9.10145
+  response: 7080562112C01D2
+- expected_values:
+    PRADO_INJ_VOLUME_TGT: 9.16004
+  response: 7080562112C01D5
+- expected_values:
+    PRADO_INJ_VOLUME_TGT: 12.14828
+  response: 7080562112C026E
+- expected_values:
+    PRADO_INJ_VOLUME_TGT: 25.05827
+  response: 7080562112C0503
+- expected_values:
+    PRADO_INJ_VOLUME_TGT: 28.35901
+  response: 7080562112C05AC
+- expected_values:
+    PRADO_INJ_VOLUME_TGT: 49.49155
+  response: 7080562112C09E6
+- expected_values:
+    PRADO_INJ_VOLUME_TGT: 50.97591
+  response: 7080562112C0A32

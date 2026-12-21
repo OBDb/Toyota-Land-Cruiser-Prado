@@ -1,0 +1,26 @@
+command_id: 700.708.221628
+test_cases:
+- expected_values:
+    PRADO_TRANS_FLUID_POST_T_3: 31.25
+  response: '708056216284740'
+- expected_values:
+    PRADO_TRANS_FLUID_POST_T_3: 35
+  response: 708056216284B00
+- expected_values:
+    PRADO_TRANS_FLUID_POST_T_3: 46.875
+  response: '7080562162856E0'
+- expected_values:
+    PRADO_TRANS_FLUID_POST_T_3: 48.75
+  response: 7080562162858C0
+- expected_values:
+    PRADO_TRANS_FLUID_POST_T_3: 53.125
+  response: 708056216285D20
+- expected_values:
+    PRADO_TRANS_FLUID_POST_T_3: 60
+  response: '708056216286400'
+- expected_values:
+    PRADO_TRANS_FLUID_POST_T_3: 61.25
+  response: '708056216286540'
+- expected_values:
+    PRADO_TRANS_FLUID_POST_T_3: 62.5
+  response: '708056216286680'

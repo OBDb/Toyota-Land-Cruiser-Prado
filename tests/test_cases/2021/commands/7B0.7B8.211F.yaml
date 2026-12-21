@@ -1,0 +1,14 @@
+command_id: 7B0.7B8.211F
+test_cases:
+- expected_values:
+    PRADO_PARKING_BRAKE: 0
+    PRADO_STOP_LIGHT: 0
+  response: 7B805611F000030
+- expected_values:
+    PRADO_PARKING_BRAKE: 1
+    PRADO_STOP_LIGHT: 0
+  response: 7B805611F400030
+- expected_values:
+    PRADO_PARKING_BRAKE: 0
+    PRADO_STOP_LIGHT: 1
+  response: 7B805611F802030

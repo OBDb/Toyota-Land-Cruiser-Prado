@@ -1,0 +1,29 @@
+command_id: 7C0.7C8.2123
+test_cases:
+- expected_values:
+    PRADO_COOLANT_T: 0
+  response: 7C803612300
+- expected_values:
+    PRADO_COOLANT_T: 35
+  response: 7C803612346
+- expected_values:
+    PRADO_COOLANT_T: 46.5
+  response: 7C80361235D
+- expected_values:
+    PRADO_COOLANT_T: 50
+  response: 7C803612364
+- expected_values:
+    PRADO_COOLANT_T: 63.5
+  response: 7C80361237F
+- expected_values:
+    PRADO_COOLANT_T: 71.5
+  response: 7C80361238F
+- expected_values:
+    PRADO_COOLANT_T: 77.5
+  response: 7C80361239B
+- expected_values:
+    PRADO_COOLANT_T: 82.5
+  response: 7C8036123A5
+- expected_values:
+    PRADO_COOLANT_T: 83.5
+  response: 7C8036123A7

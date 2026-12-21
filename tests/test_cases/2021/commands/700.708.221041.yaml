@@ -1,0 +1,14 @@
+command_id: 700.708.221041
+test_cases:
+- expected_values:
+    PRADO_ECT_IGN: 25.625
+    PRADO_ECT_INIT: 26.25
+  response: 70805621041696A
+- expected_values:
+    PRADO_ECT_IGN: 26.875
+    PRADO_ECT_INIT: 27.5
+  response: 708056210416B6C
+- expected_values:
+    PRADO_ECT_IGN: 43.125
+    PRADO_ECT_INIT: 43.75
+  response: '708056210418586'

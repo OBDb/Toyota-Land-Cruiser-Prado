@@ -1,0 +1,20 @@
+command_id: 700.708.221141
+test_cases:
+- expected_values:
+    PRADO_FUEL_RETURN_T: 28
+  response: '7080462114144'
+- expected_values:
+    PRADO_FUEL_RETURN_T: 31
+  response: '7080462114147'
+- expected_values:
+    PRADO_FUEL_RETURN_T: 43
+  response: '7080462114153'
+- expected_values:
+    PRADO_FUEL_RETURN_T: 46
+  response: '7080462114156'
+- expected_values:
+    PRADO_FUEL_RETURN_T: 48
+  response: '7080462114158'
+- expected_values:
+    PRADO_FUEL_RETURN_T: 50
+  response: 708046211415A

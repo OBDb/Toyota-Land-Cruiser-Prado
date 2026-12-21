@@ -1,0 +1,23 @@
+command_id: 7C4.7CC.2126
+test_cases:
+- expected_values:
+    PRADO_ECT: 34.55
+  response: 7CC0361265F
+- expected_values:
+    PRADO_ECT: 45.4
+  response: 7CC0361267E
+- expected_values:
+    PRADO_ECT: 48.55
+  response: 7CC03612687
+- expected_values:
+    PRADO_ECT: 63.6
+  response: 7CC036126B2
+- expected_values:
+    PRADO_ECT: 73.05
+  response: 7CC036126CD
+- expected_values:
+    PRADO_ECT: 78.3
+  response: 7CC036126DC
+- expected_values:
+    PRADO_ECT: 82.85
+  response: 7CC036126E9

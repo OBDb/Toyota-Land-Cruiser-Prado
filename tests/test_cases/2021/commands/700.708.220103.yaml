@@ -1,0 +1,30 @@
+command_id: 700.708.220103
+test_cases:
+- expected_values:
+    PRADO_ENG_ODO_RAW: 84599
+    PRADO_ENG_ODO_UNIT: KM
+  response: 7080762010301014A77
+- expected_values:
+    PRADO_ENG_ODO_RAW: 84607
+    PRADO_ENG_ODO_UNIT: KM
+  response: 7080762010301014A7F
+- expected_values:
+    PRADO_ENG_ODO_RAW: 84609
+    PRADO_ENG_ODO_UNIT: KM
+  response: 7080762010301014A81
+- expected_values:
+    PRADO_ENG_ODO_RAW: 84610
+    PRADO_ENG_ODO_UNIT: KM
+  response: 7080762010301014A82
+- expected_values:
+    PRADO_ENG_ODO_RAW: 84611
+    PRADO_ENG_ODO_UNIT: KM
+  response: 7080762010301014A83
+- expected_values:
+    PRADO_ENG_ODO_RAW: 84615
+    PRADO_ENG_ODO_UNIT: KM
+  response: 7080762010301014A87
+- expected_values:
+    PRADO_ENG_ODO_RAW: 84617
+    PRADO_ENG_ODO_UNIT: KM
+  response: 7080762010301014A89

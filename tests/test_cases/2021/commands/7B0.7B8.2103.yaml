@@ -1,0 +1,44 @@
+command_id: 7B0.7B8.2103
+test_cases:
+- expected_values:
+    PRADO_FL_VSS: 0
+    PRADO_FR_VSS: 0
+    PRADO_RL_VSS: 0
+    PRADO_RR_VSS: 0
+  response: 7B80761030000000000
+- expected_values:
+    PRADO_FL_VSS: 7.68
+    PRADO_FR_VSS: 6.4
+    PRADO_RL_VSS: 7.68
+    PRADO_RR_VSS: 6.4
+  response: 7B80761030506050600
+- expected_values:
+    PRADO_FL_VSS: 12.8
+    PRADO_FR_VSS: 12.8
+    PRADO_RL_VSS: 12.8
+    PRADO_RR_VSS: 12.8
+  response: 7B80761030A0A0A0A00
+- expected_values:
+    PRADO_FL_VSS: 15.36
+    PRADO_FR_VSS: 15.36
+    PRADO_RL_VSS: 15.36
+    PRADO_RR_VSS: 15.36
+  response: 7B80761030C0C0C0C00
+- expected_values:
+    PRADO_FL_VSS: 37.12
+    PRADO_FR_VSS: 37.12
+    PRADO_RL_VSS: 37.12
+    PRADO_RR_VSS: 37.12
+  response: 7B80761031D1D1D1D00
+- expected_values:
+    PRADO_FL_VSS: 44.8
+    PRADO_FR_VSS: 46.08
+    PRADO_RL_VSS: 44.8
+    PRADO_RR_VSS: 46.08
+  response: 7B80761032423242300
+- expected_values:
+    PRADO_FL_VSS: 48.64
+    PRADO_FR_VSS: 48.64
+    PRADO_RL_VSS: 48.64
+    PRADO_RR_VSS: 48.64
+  response: 7B80761032626262600

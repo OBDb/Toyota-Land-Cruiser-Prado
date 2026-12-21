@@ -1,0 +1,26 @@
+command_id: 700.708.221074
+test_cases:
+- expected_values:
+    PRADO_EOP: 124.29688
+  response: '708056210740637'
+- expected_values:
+    PRADO_EOP: 124.60938
+  response: 70805621074063B
+- expected_values:
+    PRADO_EOP: 129.76562
+  response: 70805621074067D
+- expected_values:
+    PRADO_EOP: 152.03125
+  response: 70805621074079A
+- expected_values:
+    PRADO_EOP: 206.40625
+  response: 708056210740A52
+- expected_values:
+    PRADO_EOP: 405.07812
+  response: '708056210741441'
+- expected_values:
+    PRADO_EOP: 411.71875
+  response: '708056210741496'
+- expected_values:
+    PRADO_EOP: 449.60938
+  response: 70805621074167B
