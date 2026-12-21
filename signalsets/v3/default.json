@@ -174,7 +174,7 @@
   ]},
 { "hdr": "700", "rax": "708", "cmd": {"22": "112C"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
-    {"id": "PRADO_INJ_VOLUME_TGT", "path": "Engine", "fmt": { "len": 16, "max": 639, "mul": 19531, "div": 1000000, "unit": "unknown" }, "name": "Injection volume - target"}
+    {"id": "PRADO_INJ_VOLUME_TGT", "path": "Engine", "fmt": { "len": 16, "max": 1279, "mul": 19531, "div": 1000000, "unit": "unknown" }, "name": "Injection volume - target"}
   ]},
 { "hdr": "700", "rax": "708", "cmd": {"22": "112F"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
