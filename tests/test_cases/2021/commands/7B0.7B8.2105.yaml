@@ -1,0 +1,56 @@
+command_id: 7B0.7B8.2105
+test_cases:
+- expected_values:
+    PRADO_DECEL: -0.92682
+    PRADO_DECEL2: 0.49906
+  response: |-
+    7B81009610579830327
+    7B82100053200000000
+- expected_values:
+    PRADO_DECEL: 0.07129
+    PRADO_DECEL2: -0.07129
+  response: |-
+    7B810096105807F0301
+    7B82100FF1400000000
+- expected_values:
+    PRADO_DECEL: 0.35647
+    PRADO_DECEL2: 1.06941
+  response: |-
+    7B8100961058287060E
+    7B82128119800000000
+- expected_values:
+    PRADO_DECEL: 0.49906
+    PRADO_DECEL2: 0.21388
+  response: |-
+    7B81009610583810354
+    7B82100FFEF00000000
+- expected_values:
+    PRADO_DECEL: 0.49906
+    PRADO_DECEL2: 0.21388
+  response: |-
+    7B81009610583810355
+    7B82100000F00000000
+- expected_values:
+    PRADO_DECEL: 0.49906
+    PRADO_DECEL2: 0.21388
+  response: |-
+    7B81009610583810355
+    7B82100FFFA00000000
+- expected_values:
+    PRADO_DECEL: 0.64165
+    PRADO_DECEL2: 0.07129
+  response: |-
+    7B81009610584800355
+    7B82100001000000000
+- expected_values:
+    PRADO_DECEL: 1.06941
+    PRADO_DECEL2: -0.07129
+  response: |-
+    7B810096105877F06E0
+    7B821160FED00000000
+- expected_values:
+    PRADO_DECEL: 1.06941
+    PRADO_DECEL2: 0.49906
+  response: |-
+    7B8100961058783075A
+    7B821391B6900000000

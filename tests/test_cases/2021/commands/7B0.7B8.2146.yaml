@@ -1,0 +1,51 @@
+command_id: 7B0.7B8.2146
+test_cases:
+- expected_values:
+    PRADO_ZP_DEC: 0
+    PRADO_ZP_DEC2: 0
+    PRADO_ZP_YAW_RATE: 0
+  response: |-
+    7B8100961460000807F
+    7B821D04A0B00000000
+- expected_values:
+    PRADO_ZP_DEC: 0
+    PRADO_ZP_DEC2: 0
+    PRADO_ZP_YAW_RATE: 0
+  response: |-
+    7B8100961460000807F
+    7B821D44A0B00000000
+- expected_values:
+    PRADO_ZP_DEC: 0
+    PRADO_ZP_DEC2: 0
+    PRADO_ZP_YAW_RATE: 0
+  response: |-
+    7B8100961460000807F
+    7B821D54A0900000000
+- expected_values:
+    PRADO_ZP_DEC: 0
+    PRADO_ZP_DEC2: 0
+    PRADO_ZP_YAW_RATE: 0
+  response: |-
+    7B8100961460000807F
+    7B821D64A0900000000
+- expected_values:
+    PRADO_ZP_DEC: 0
+    PRADO_ZP_DEC2: 0
+    PRADO_ZP_YAW_RATE: 0
+  response: |-
+    7B8100961460000807F
+    7B821DA4A0900000000
+- expected_values:
+    PRADO_ZP_DEC: 0
+    PRADO_ZP_DEC2: 0
+    PRADO_ZP_YAW_RATE: 0
+  response: |-
+    7B8100961460000807F
+    7B821DC4A0900000000
+- expected_values:
+    PRADO_ZP_DEC: 0
+    PRADO_ZP_DEC2: 0
+    PRADO_ZP_YAW_RATE: 0
+  response: |-
+    7B8100961460000807F
+    7B821E24A0700000000

@@ -1,0 +1,38 @@
+command_id: 7B0.7B8.2142
+test_cases:
+- expected_values:
+    PRADO_FL_ACC: 0
+    PRADO_FR_ACC: 0
+    PRADO_RL_ACC: 0
+    PRADO_RR_ACC: 0
+  response: 7B806614200000000
+- expected_values:
+    PRADO_FL_ACC: 0
+    PRADO_FR_ACC: 0
+    PRADO_RL_ACC: 0
+    PRADO_RR_ACC: 255
+  response: 7B80661420000FF00
+- expected_values:
+    PRADO_FL_ACC: 0
+    PRADO_FR_ACC: 255
+    PRADO_RL_ACC: 255
+    PRADO_RR_ACC: 255
+  response: 7B8066142FF00FFFF
+- expected_values:
+    PRADO_FL_ACC: 254
+    PRADO_FR_ACC: 255
+    PRADO_RL_ACC: 255
+    PRADO_RR_ACC: 0
+  response: 7B8066142FFFE00FF
+- expected_values:
+    PRADO_FL_ACC: 255
+    PRADO_FR_ACC: 255
+    PRADO_RL_ACC: 0
+    PRADO_RR_ACC: 0
+  response: 7B8066142FFFF0000
+- expected_values:
+    PRADO_FL_ACC: 255
+    PRADO_FR_ACC: 255
+    PRADO_RL_ACC: 0
+    PRADO_RR_ACC: 255
+  response: 7B8066142FFFFFF00

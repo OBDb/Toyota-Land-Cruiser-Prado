@@ -1,0 +1,44 @@
+command_id: 700.708.22113E
+test_cases:
+- expected_values:
+    PRADO_FUEL_T_1: 28
+    PRADO_FUEL_T_2: 28
+    PRADO_FUEL_T_3: 28
+    PRADO_FUEL_T_4: 26
+  response: '7080762113E44444442'
+- expected_values:
+    PRADO_FUEL_T_1: 32
+    PRADO_FUEL_T_2: 32
+    PRADO_FUEL_T_3: 32
+    PRADO_FUEL_T_4: 30
+  response: '7080762113E48484846'
+- expected_values:
+    PRADO_FUEL_T_1: 43
+    PRADO_FUEL_T_2: 43
+    PRADO_FUEL_T_3: 44
+    PRADO_FUEL_T_4: 41
+  response: '7080762113E53535451'
+- expected_values:
+    PRADO_FUEL_T_1: 43
+    PRADO_FUEL_T_2: 44
+    PRADO_FUEL_T_3: 44
+    PRADO_FUEL_T_4: 41
+  response: '7080762113E53545451'
+- expected_values:
+    PRADO_FUEL_T_1: 46
+    PRADO_FUEL_T_2: 48
+    PRADO_FUEL_T_3: 46
+    PRADO_FUEL_T_4: 43
+  response: '7080762113E56585653'
+- expected_values:
+    PRADO_FUEL_T_1: 49
+    PRADO_FUEL_T_2: 50
+    PRADO_FUEL_T_3: 48
+    PRADO_FUEL_T_4: 47
+  response: 7080762113E595A5857
+- expected_values:
+    PRADO_FUEL_T_1: 51
+    PRADO_FUEL_T_2: 51
+    PRADO_FUEL_T_3: 50
+    PRADO_FUEL_T_4: 50
+  response: 7080762113E5B5B5A5A

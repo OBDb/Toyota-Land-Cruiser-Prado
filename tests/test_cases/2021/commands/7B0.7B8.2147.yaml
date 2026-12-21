@@ -1,0 +1,44 @@
+command_id: 7B0.7B8.2147
+test_cases:
+- expected_values:
+    PRADO_LAT_G: 0
+    PRADO_LNG_G: 0
+    PRADO_STEER_ANGLE: 12.9
+    PRADO_YAW_RATE3: 0
+  response: 7B80761470000808081
+- expected_values:
+    PRADO_LAT_G: 0
+    PRADO_LNG_G: 0.06
+    PRADO_STEER_ANGLE: -319.7
+    PRADO_YAW_RATE3: 0
+  response: 7B80761470003807383
+- expected_values:
+    PRADO_LAT_G: 0
+    PRADO_LNG_G: 0.06
+    PRADO_STEER_ANGLE: 1.8
+    PRADO_YAW_RATE3: 0
+  response: 7B80761470003808012
+- expected_values:
+    PRADO_LAT_G: 0
+    PRADO_LNG_G: 0.06
+    PRADO_STEER_ANGLE: 7.4
+    PRADO_YAW_RATE3: 0
+  response: 7B8076147000380804A
+- expected_values:
+    PRADO_LAT_G: 0
+    PRADO_LNG_G: -0.1
+    PRADO_STEER_ANGLE: 70.5
+    PRADO_YAW_RATE3: 5
+  response: 7B807614700FB8582C1
+- expected_values:
+    PRADO_LAT_G: 0.08
+    PRADO_LNG_G: 0.04
+    PRADO_STEER_ANGLE: 19.4
+    PRADO_YAW_RATE3: 3
+  response: 7B807614704028380C2
+- expected_values:
+    PRADO_LAT_G: 0.12
+    PRADO_LNG_G: 0.02
+    PRADO_STEER_ANGLE: 27.3
+    PRADO_YAW_RATE3: 5
+  response: 7B80761470601858111

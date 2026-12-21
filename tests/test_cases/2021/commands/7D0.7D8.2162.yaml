@@ -1,0 +1,23 @@
+command_id: 7D0.7D8.2162
+test_cases:
+- expected_values:
+    PRADO_PARKING_BRAKE_2: 0
+  response: 7D8056162010D00
+- expected_values:
+    PRADO_PARKING_BRAKE_2: 0
+  response: 7D8056162012100
+- expected_values:
+    PRADO_PARKING_BRAKE_2: 1
+  response: 7D8056162030000
+- expected_values:
+    PRADO_PARKING_BRAKE_2: 0
+  response: 7D8056162092800
+- expected_values:
+    PRADO_PARKING_BRAKE_2: 0
+  response: 7D8056162093600
+- expected_values:
+    PRADO_PARKING_BRAKE_2: 0
+  response: 7D8056162093800
+- expected_values:
+    PRADO_PARKING_BRAKE_2: 1
+  response: 7D80561620B0000

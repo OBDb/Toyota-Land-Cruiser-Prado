@@ -1,0 +1,8 @@
+command_id: 700.708.221084
+test_cases:
+- expected_values:
+    PRADO_ROUGH_IDLE_1: 0
+    PRADO_ROUGH_IDLE_2: 0
+    PRADO_ROUGH_IDLE_3: 0
+    PRADO_ROUGH_IDLE_4: 0
+  response: 7080762108401000F00

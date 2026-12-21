@@ -1,0 +1,30 @@
+command_id: 7B0.7B8.2106
+test_cases:
+- expected_values:
+    PRADO_YAW_RATE: -7
+    PRADO_YAW_RATE2: -8
+  response: 7B80561067978E9
+- expected_values:
+    PRADO_YAW_RATE: 0
+    PRADO_YAW_RATE2: -13
+  response: 7B8056106807358
+- expected_values:
+    PRADO_YAW_RATE: 0
+    PRADO_YAW_RATE2: -1
+  response: 7B8056106807FE2
+- expected_values:
+    PRADO_YAW_RATE: 0
+    PRADO_YAW_RATE2: 0
+  response: 7B805610680801E
+- expected_values:
+    PRADO_YAW_RATE: 2
+    PRADO_YAW_RATE2: 0
+  response: 7B8056106828069
+- expected_values:
+    PRADO_YAW_RATE: 2
+    PRADO_YAW_RATE2: 0
+  response: 7B8056106828087
+- expected_values:
+    PRADO_YAW_RATE: 4
+    PRADO_YAW_RATE2: 0
+  response: 7B80561068480B4

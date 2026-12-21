@@ -1,0 +1,20 @@
+command_id: 7C4.7CC.2121
+test_cases:
+- expected_values:
+    PRADO_CABIN_T: 22.25
+  response: 7CC03612173
+- expected_values:
+    PRADO_CABIN_T: 22.5
+  response: 7CC03612174
+- expected_values:
+    PRADO_CABIN_T: 22.75
+  response: 7CC03612175
+- expected_values:
+    PRADO_CABIN_T: 23
+  response: 7CC03612176
+- expected_values:
+    PRADO_CABIN_T: 24.5
+  response: 7CC0361217C
+- expected_values:
+    PRADO_CABIN_T: 25.75
+  response: 7CC03612181

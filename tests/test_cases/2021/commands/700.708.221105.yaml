@@ -1,0 +1,17 @@
+command_id: 700.708.221105
+test_cases:
+- expected_values:
+    PRADO_PM_ACCUMULATION_RAT_1: 16
+  response: '7080462110508'
+- expected_values:
+    PRADO_PM_ACCUMULATION_RAT_1: 20
+  response: 708046211050A
+- expected_values:
+    PRADO_PM_ACCUMULATION_RAT_1: 22
+  response: 708046211050B
+- expected_values:
+    PRADO_PM_ACCUMULATION_RAT_1: 24
+  response: 708046211050C
+- expected_values:
+    PRADO_PM_ACCUMULATION_RAT_1: 26
+  response: 708046211050D
