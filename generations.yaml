@@ -1,0 +1,16 @@
+references:
+  - "https://en.wikipedia.org/wiki/Toyota_Land_Cruiser_Prado"
+
+generations:
+  - name: "J120"
+    start_year: 2003
+    end_year: 2009
+    description: "The third Land Cruiser Prado, sold in North America as the Lexus GX 470."
+  - name: "J150"
+    start_year: 2010
+    end_year: 2023
+    description: "The fourth Land Cruiser Prado, the Lexus GX 460's twin, with 2.7 and 4.0 petrol and 2.8 diesel engines."
+  - name: "J250"
+    start_year: 2024
+    end_year: 2026
+    description: "The fifth Land Cruiser Prado on the TNGA-F platform, sold in North America as the Land Cruiser."
