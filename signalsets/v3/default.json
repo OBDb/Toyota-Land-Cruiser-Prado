@@ -748,6 +748,14 @@
     {"id": "PRADO_CLOSED_THROTTLE_POS_ON", "path": "Engine", "fmt": {"bix": 125, "len": 1,  "max": 1,                                                             "unit": "scalar"     }, "name": "Closed throttle position switch on"},
     {"id": "PRADO_FC_TAU_ON",              "path": "Engine", "fmt": {"bix": 127, "len": 1,  "max": 1,                                                             "unit": "scalar"     }, "name": "Fuel cut TAU on"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"21": "38"}, "freq": 5, "filter": { "from": 2015, "to": 2020 },
+  "signals": [
+    {"id": "PRADO_CAT_DP",           "path": "Engine", "fmt": {"bix": 40,  "len": 16, "max": 32.76,  "min": -32.768,           "div": 1000, "add": -32.768, "unit": "kilopascal" }, "name": "Catalyst differential pressure"},
+    {"id": "PRADO_DP_CORR",          "path": "Engine", "fmt": {"bix": 56,  "len": 16, "max": 327.67, "min": -327.68,           "div": 100,  "add": -327.68, "unit": "kilopascal" }, "name": "Differential pressure correction"},
+    {"id": "PRADO_DPF_ACCUMULATION", "path": "Engine", "fmt": {"bix": 72,  "len": 8,  "max": 510,                    "mul": 2,                              "unit": "percent"    }, "name": "Diesel particulate filter accumulation level"},
+    {"id": "PRADO_EXH_ADJ",          "path": "Engine", "fmt": {"bix": 96,  "len": 16, "max": 327.67, "min": -327.68,           "div": 100,  "add": -327.68, "unit": "scalar"     }, "name": "Exhaust fuel addition feedback"},
+    {"id": "PRADO_PM_STATE",         "path": "Engine", "fmt": {"bix": 112, "len": 8,  "max": 255,                                                           "unit": "scalar"     }, "name": "Regeneration state"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "39"}, "freq": 0.25,
   "signals": [
     {"id": "PRADO_ACIS_VSV_ON",           "path": "Engine",       "fmt": {"bix": 3,  "len": 1, "max": 1, "unit": "scalar" }, "name": "Acoustic control induction system vacuum switching valve on"},
@@ -772,6 +780,23 @@
     {"id": "PRADO_INJ_VOL_CYL_1", "path": "Engine", "fmt": {           "len": 16, "max": 0.002,                          "div": 32000000,             "unit": "liters"       }, "name": "Injection volume per 10 injections, cylinder 1"},
     {"id": "PRADO_INJ_DUR_CYL_1", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 65.535,                         "div": 1000,                 "unit": "milliseconds" }, "name": "Injection duration for cylinder 1"},
     {"id": "PRADO_TOT_FT_1",      "path": "Engine", "fmt": {"bix": 32, "len": 8,  "max": 49.6,   "min": -50, "mul": 100, "div": 256,      "add": -50, "unit": "percent"      }, "name": "Total fuel trim, bank 1"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"21": "3D"}, "freq": 1, "filter": { "from": 2015, "to": 2020 },
+  "signals": [
+    {"id": "PRADO_PILOT1_DUR",   "path": "Engine", "fmt": {            "len": 16, "max": 65.535,                        "div": 1000,              "unit": "milliseconds" }, "name": "Pilot 1 injection duration"},
+    {"id": "PRADO_PILOT2_DUR",   "path": "Engine", "fmt": {"bix": 16,  "len": 16, "max": 65.535,                        "div": 1000,              "unit": "milliseconds" }, "name": "Pilot 2 injection duration"},
+    {"id": "PRADO_MAIN_DUR",     "path": "Engine", "fmt": {"bix": 32,  "len": 16, "max": 65.535,                        "div": 1000,              "unit": "milliseconds" }, "name": "Main injection duration"},
+    {"id": "PRADO_AFTER_DUR",    "path": "Engine", "fmt": {"bix": 48,  "len": 16, "max": 65.535,                        "div": 1000,              "unit": "milliseconds" }, "name": "After injection duration"},
+    {"id": "PRADO_PILOT1_ANGLE", "path": "Engine", "fmt": {"bix": 64,  "len": 16, "max": 301,    "min": -210,           "div": 128,  "add": -210, "unit": "degrees"      }, "name": "Pilot 1 injection timing, crank angle"},
+    {"id": "PRADO_PILOT2_ANGLE", "path": "Engine", "fmt": {"bix": 80,  "len": 16, "max": 301,    "min": -210,           "div": 128,  "add": -210, "unit": "degrees"      }, "name": "Pilot 2 injection timing, crank angle"},
+    {"id": "PRADO_AFTER_ANGLE",  "path": "Engine", "fmt": {"bix": 96,  "len": 16, "max": 301,    "min": -210,           "div": 128,  "add": -210, "unit": "degrees"      }, "name": "After injection timing, crank angle"},
+    {"id": "PRADO_CYL1_ADJ",     "path": "Engine", "fmt": {"bix": 120, "len": 8,  "max": 9.9,    "min": -10,  "mul": 5, "div": 64,   "add": -10,  "unit": "unknown"      }, "name": "Injection feedback, cylinder 1"},
+    {"id": "PRADO_CYL2_ADJ",     "path": "Engine", "fmt": {"bix": 128, "len": 8,  "max": 9.9,    "min": -10,  "mul": 5, "div": 64,   "add": -10,  "unit": "unknown"      }, "name": "Injection feedback, cylinder 2"},
+    {"id": "PRADO_CYL3_ADJ",     "path": "Engine", "fmt": {"bix": 136, "len": 8,  "max": 9.9,    "min": -10,  "mul": 5, "div": 64,   "add": -10,  "unit": "unknown"      }, "name": "Injection feedback, cylinder 3"},
+    {"id": "PRADO_CYL4_ADJ",     "path": "Engine", "fmt": {"bix": 144, "len": 8,  "max": 9.9,    "min": -10,  "mul": 5, "div": 64,   "add": -10,  "unit": "unknown"      }, "name": "Injection feedback, cylinder 4"},
+    {"id": "PRADO_INJ_VOL_7E0",  "path": "Engine", "fmt": {"bix": 152, "len": 16, "max": 1279,                "mul": 5, "div": 256,               "unit": "unknown"      }, "name": "Injection volume"},
+    {"id": "PRADO_PRE_DUR",      "path": "Engine", "fmt": {"bix": 272, "len": 16, "max": 65.535,                        "div": 1000,              "unit": "milliseconds" }, "name": "Pre injection duration"},
+    {"id": "PRADO_PRE_ANGLE",    "path": "Engine", "fmt": {"bix": 288, "len": 16, "max": 301,    "min": -210,           "div": 128,  "add": -210, "unit": "degrees"      }, "name": "Pre injection timing, crank angle"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "3E"}, "freq": 5,
   "signals": [
